@@ -1,0 +1,25 @@
+# Entornos virtuales
+venv/
+.env
+
+# Archivos Python compilados
+*.pyc
+__pycache__/
+
+# Archivos de configuración locales
+*.sqlite3
+*.log
+.env
+
+# Archivos de Django
+db.sqlite3
+
+# Archivos de Docker
+*.pid
+
+# Directorios de IDE
+.vscode/
+.idea/
+
+# Archivos de migraciones (si así se desea, generalmente se versionan)
+#*/migrations/__pycache__/
